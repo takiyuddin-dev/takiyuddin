@@ -6,7 +6,7 @@
 
 **بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ**
 
-[![Download APK](https://img.shields.io/badge/Download-APK_v2.4.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.4.0/takiyuddinv2.4.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
 
 ![Size](https://img.shields.io/badge/Size-65_MB-blue?style=flat-square) ![Android](https://img.shields.io/badge/Android-7.0+_·_64--bit_ARM-3DDC84?style=flat-square&logo=android&logoColor=white) ![Languages](https://img.shields.io/badge/Türkçe_·_English_·_العربية-orange?style=flat-square)
 
@@ -51,14 +51,11 @@
 
 <a id="whats-new"></a>
 
-## 🆕 What's New in v2.4.0
+## 🆕 What's New in v2.5.0
 
-- 📄 **Diyanet mushaf page numbers** and juz (verse card, header, surah picker, favorites)
-- 📍 New location picker: **Türkiye by default, all 81 provinces and their districts**, accent-insensitive search
-- 🛠️ Districts are now listed **under the right province**
-- ⏳ The widget's big number is now the **time left**; also works in dark mode
-- 📖 Juz boundaries follow **Turkish mushafs** (juz 4, 7, 11, 26)
-- 📱 **Layout fixes** for large font sizes (home, Sadâ, Quran)
+- 🔊 **Spoken translation:** Auto-read can play *Arabic only*, *translation only* or *Arabic + translation* (default). The translation is read aloud by the phone's text-to-speech in a **male voice**; adjustable speed, bracketed notes skipped
+- 🎧 **Background listening:** Keep listening with the screen off, while driving or on public transport; **pause and resume from the notification and lock screen**
+- 🛠️ The Quran settings sheet now scrolls smoothly from the first swipe
 
 <sub>Earlier versions: [Releases](https://github.com/takiyuddin-dev/takiyuddin/releases)</sub>
 
@@ -66,13 +63,13 @@
 
 ## 📥 Download the App
 
-[![Download APK](https://img.shields.io/badge/Download-APK_v2.4.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.4.0/takiyuddinv2.4.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
 
 1. Tap the button above to download the APK.
 2. Open the file; allow "Install unknown apps" if asked.
 3. Tap **Install**. It installs over the old version and keeps your data.
 
-> ⚠️ v2.4.0 runs on **64-bit ARM** phones only (almost every phone since 2017). On older 32-bit devices, use [v2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0).
+> ⚠️ v2.5.0 runs on **64-bit ARM** phones only (almost every phone since 2017). On older 32-bit devices, use [v2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0).
 
 <sub>[All releases](https://github.com/takiyuddin-dev/takiyuddin/releases)</sub>
 
