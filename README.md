@@ -6,7 +6,7 @@
 
 **بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ**
 
-[![Download APK](https://img.shields.io/badge/İndir-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
+[![Download APK](https://img.shields.io/badge/İndir-APK_v2.5.1-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.1/takiyuddinv2.5.1.apk)
 
 ![Boyut](https://img.shields.io/badge/Boyut-65_MB-blue?style=flat-square) ![Android](https://img.shields.io/badge/Android-7.0+_·_64--bit_ARM-3DDC84?style=flat-square&logo=android&logoColor=white) ![Languages](https://img.shields.io/badge/Türkçe_·_English_·_العربية-orange?style=flat-square)
 
@@ -51,8 +51,9 @@
 
 <a id="whats-new"></a>
 
-## 🆕 v2.5.0 Yenilikler
+## 🆕 v2.5.1 Yenilikler
 
+- 🔔 **Güncelleme bildirimi:** Yeni sürüm çıktığında Ayarlar sekmesinde rozet görünür; Hakkında bölümündeki **Güncelle** düğmesi yenilikleri gösterip APK'yı indirir. **Denetle** ile elle de kontrol edebilirsiniz
 - 🔊 **Sesli meal:** Otomatik okumada *Sadece Arapça*, *Sadece meal* veya *Arapça + meal* (varsayılan). Meal, telefonun metin okuma motoruyla **erkek sesle** okunur; hız ayarlanabilir, ayraç içi açıklamalar atlanır
 - 🎧 **Arka planda dinleme:** Ekran kapalıyken, arabada ya da toplu taşımada dinlemeye devam edin; **bildirim çubuğundan ve kilit ekranından** duraklatıp devam ettirin
 - 🛠️ Kur'an ayarları paneli artık ilk dokunuşta takılmadan kayıyor
@@ -63,13 +64,13 @@
 
 ## 📥 Uygulamayı İndir
 
-[![Download APK](https://img.shields.io/badge/İndir-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
+[![Download APK](https://img.shields.io/badge/İndir-APK_v2.5.1-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.1/takiyuddinv2.5.1.apk)
 
 1. Yukarıdaki butona dokunup APK'yı indirin.
 2. İndirilen dosyayı açın; istenirse "Bilinmeyen kaynaklardan yükleme"ye izin verin.
 3. **Yükle**'ye dokunun. Eski sürümün üzerine kurulur, verileriniz korunur.
 
-> ⚠️ v2.5.0 yalnızca **64-bit ARM** telefonlarda çalışır (2017 sonrası telefonların neredeyse tamamı). Eski 32-bit cihazlar için [v2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0) sürümünü kullanın.
+> ⚠️ v2.5.1 yalnızca **64-bit ARM** telefonlarda çalışır (2017 sonrası telefonların neredeyse tamamı). Eski 32-bit cihazlar için [v2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0) sürümünü kullanın.
 
 <sub>[Tüm sürümler](https://github.com/takiyuddin-dev/takiyuddin/releases)</sub>
 

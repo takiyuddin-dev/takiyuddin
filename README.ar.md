@@ -6,7 +6,7 @@
 
 **بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ**
 
-[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.1-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.1/takiyuddinv2.5.1.apk)
 
 ![Size](https://img.shields.io/badge/Size-65_MB-blue?style=flat-square) ![Android](https://img.shields.io/badge/Android-7.0+_·_64--bit_ARM-3DDC84?style=flat-square&logo=android&logoColor=white) ![Languages](https://img.shields.io/badge/Türkçe_·_English_·_العربية-orange?style=flat-square)
 
@@ -54,8 +54,9 @@
 
 <a id="whats-new"></a>
 
-## 🆕 الجديد في الإصدار 2.5.0
+## 🆕 الجديد في الإصدار 2.5.1
 
+- 🔔 **إشعار التحديث:** عند صدور إصدار جديد تظهر شارة على تبويب الإعدادات، ويعرض زر **تحديث** في قسم «حول» الجديد ثم ينزّل ملف APK. ويمكنك التحقق يدويًا عبر زر **تحقق**
 - 🔊 **الترجمة المسموعة:** القراءة التلقائية: *العربية فقط* أو *الترجمة فقط* أو *العربية + الترجمة* (افتراضيًا). تُقرأ الترجمة **بصوت ذكوري** عبر تحويل النص إلى كلام في الهاتف، مع ضبط السرعة وتخطي الملاحظات بين الأقواس
 - 🎧 **الاستماع في الخلفية:** تابع الاستماع والشاشة مطفأة، أثناء القيادة أو في المواصلات العامة؛ **إيقاف مؤقت واستئناف من شريط الإشعارات وشاشة القفل**
 - 🛠️ لوحة إعدادات القرآن تتمرر الآن بسلاسة من أول لمسة
@@ -66,13 +67,13 @@
 
 ## 📥 تحميل التطبيق
 
-[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.0-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.0/takiyuddinv2.5.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK_v2.5.1-success?style=for-the-badge&logo=android)](https://github.com/takiyuddin-dev/takiyuddin/releases/download/v2.5.1/takiyuddinv2.5.1.apk)
 
 1. اضغط على الزر أعلاه لتنزيل ملف APK.
 2. افتح الملف، واسمح بـ«تثبيت التطبيقات غير المعروفة» إذا طُلب ذلك.
 3. اضغط **تثبيت**. يُثبَّت فوق الإصدار القديم مع الحفاظ على بياناتك.
 
-> ⚠️ يعمل الإصدار 2.5.0 على هواتف **ARM ذات 64 بت** فقط (تقريباً كل الهواتف منذ 2017). على الأجهزة القديمة ذات 32 بت استخدم [الإصدار 2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0).
+> ⚠️ يعمل الإصدار 2.5.1 على هواتف **ARM ذات 64 بت** فقط (تقريباً كل الهواتف منذ 2017). على الأجهزة القديمة ذات 32 بت استخدم [الإصدار 2.0.0](https://github.com/takiyuddin-dev/takiyuddin/releases/tag/v2.0.0).
 
 <sub>[جميع الإصدارات](https://github.com/takiyuddin-dev/takiyuddin/releases)</sub>
 
